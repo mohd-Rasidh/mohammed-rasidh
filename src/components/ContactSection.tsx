@@ -107,9 +107,10 @@ const ContactSection = () => {
             />
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
+              disabled={sending}
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity disabled:opacity-50"
             >
-              <Send size={16} /> Send Message
+              {sent ? <><CheckCircle size={16} /> Sent!</> : sending ? "Sending..." : <><Send size={16} /> Send Message</>}
             </button>
           </motion.form>
         </div>
