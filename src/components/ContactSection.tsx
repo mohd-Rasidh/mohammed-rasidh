@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Phone, Linkedin, Github, Send } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, Send, CheckCircle } from "lucide-react";
+import emailjs from "@emailjs/browser";
 
 const contactInfo = [
   { icon: Mail, label: "mohammedrasidh2005@gmail.com", href: "mailto:mohammedrasidh2005@gmail.com" },
@@ -11,10 +12,27 @@ const contactInfo = [
 
 const ContactSection = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [sending, setSending] = useState(false);
+  const [sent, setSent] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    window.location.href = `mailto:mohammedrasidh2005@gmail.com?subject=Message from ${form.name}&body=${form.message}`;
+    setSending(true);
+    try {
+      await emailjs.send("service_vf7j2rb", "template_q87dwvl", {
+        from_name: form.name,
+        from_email: form.email,
+        message: form.message,
+      }, "qrVNy1y0fZzB1qmek");
+      setSent(true);
+      setForm({ name: "", email: "", message: "" });
+      setTimeout(() => setSent(false), 4000);
+    } catch (err) {
+      console.error("EmailJS error:", err);
+      alert("Failed to send message. Please try again.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
