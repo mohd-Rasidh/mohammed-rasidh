@@ -44,13 +44,16 @@ const AboutSection = () => (
           transition={{ duration: 0.6, delay: 0.1 }}
         >
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Mohammed Rasidh M is a passionate Computer Science student with a strong interest in Artificial Intelligence, Machine Learning, and innovative technology solutions. As a pre-final year student, he actively explores emerging technologies and applies them through real-world projects, coding challenges, and hackathons.
+            I am Mohammed Rasidh M, a passionate Computer Science student with a strong interest in Artificial Intelligence, Machine Learning, and innovative technology solutions. As a pre-final year student, I actively explore emerging technologies and apply them through real-world projects, coding challenges, and hackathons.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            He enjoys solving complex problems using programming and data-driven approaches. His focus is on building intelligent systems that improve accessibility, automate processes, and create meaningful impact through technology.
+            I enjoy solving complex problems using programming and data-driven approaches. My focus is on building intelligent systems that can improve accessibility, automate processes, and create meaningful impact through technology. I continuously work on developing my skills in AI, software development, and modern computing technologies.
+          </p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            I have participated in technical programs and collaborative projects that helped me gain practical experience in problem solving, algorithmic thinking, and system development. I am always eager to learn new technologies, work on challenging ideas, and contribute to innovative solutions in the field of AI.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            His goal is to grow as an AI engineer and technology innovator, developing solutions that make technology smarter, more accessible, and beneficial for society.
+            My goal is to grow as an AI engineer and technology innovator, developing solutions that make technology smarter, more accessible, and beneficial for society.
           </p>
 
           <div className="grid grid-cols-2 gap-4">
